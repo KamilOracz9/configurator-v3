@@ -1,7 +1,12 @@
-import type { NextConfig } from "next";
+
+import { NextConfig } from 'next';
+import createNextIntlPlugin from 'next-intl/plugin';
 
 const nextConfig: NextConfig = {
-  /* config options here */
+    images: {
+        domains: ['panel.newtrendy.pl', 'data.newtrendy.pl', 'localhost', 'developers.newtrendy.usermd.net', 'player.newtrendy.usermd.net'],
+    }
 };
 
-export default nextConfig;
+const withNextIntl = createNextIntlPlugin('./lib/i18n/request.ts');
+export default withNextIntl(nextConfig);

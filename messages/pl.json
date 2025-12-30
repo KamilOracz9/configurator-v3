@@ -1,0 +1,32 @@
+{
+    "HomePage": {
+        "Title": "Wybierz i skonfiguruj swój produkt:",
+        "ClearFilters": "Wyczyść wybór",
+        "HeaderTooltip": "Zresetuj wybory nadane w filtrach abo zobaczyć wszystkie dostępne kolekcji",
+        "Accordions": {
+            "Category": {
+                "Title": "Rodzaj rozwiązania"
+            },
+            "Color": {
+                "Title": "Kolor i wykończenie"
+            },
+            "DoorsType": {
+                "Title": "Otwieranie drzwi"
+            },
+            "DoorsCount": {
+                "Items": {
+                    "1": "1-drzwiowe",
+                    "2": "2-drzwiowe"
+                }
+            },
+            "Shape": {
+                "Title": "Kształt produktu"
+            }
+        },
+        "Products": {
+            "Title": "Wyniki filtrowania",
+            "Button": "Konfiguruj",
+            "Price": "Cena od {price} zł netto"
+        }
+    }
+}

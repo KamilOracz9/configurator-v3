@@ -1,0 +1,52 @@
+@layer components {
+    [class^="section-grid"] {
+        --max-column-width: 1fr;
+
+        display: grid;
+        grid-template-columns: repeat(auto-fill, var(--max-column-width));
+        gap: 1.5rem;
+    }
+
+    .section-grid-sm {
+        --max-column-width: var(--section-grid-max-column-width-sm);
+
+        p {
+            @apply text-xs p-1;
+        }
+    }
+
+    .section-grid-md {
+        --max-column-width: var(--section-grid-max-column-width-md);
+
+        p {
+            @apply p-2;
+        }
+    }
+
+    .section-grid-auto {
+        grid-auto-flow: column;
+        grid-auto-columns: max-content;
+
+        p {
+            @apply p-1;
+        }
+    }
+
+    .section-grid-products {
+        --max-column-width: calc(var(--section-grid-max-column-width-products) * 0.75);
+
+        grid-template-columns: repeat(auto-fill, minmax(var(--max-column-width), 1fr));
+    }
+
+    @media screen and (min-width: 640px) {
+        .section-grid-products {
+            --max-column-width: var(--section-grid-max-column-width-products);
+        }
+    }
+
+    @media screen and (max-width: 768px) {
+        [class^="section-grid"] {
+            grid-template-columns: repeat(auto-fill, minmax(var(--max-column-width), 1fr));
+        }
+    }
+}
