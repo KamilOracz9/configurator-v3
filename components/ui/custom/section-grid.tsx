@@ -11,6 +11,7 @@ export enum GridItemType {
 type Props = {
   size: "sm" | "md" | "lg" | "products" | "auto";
   items: any[];
+  params?: Record<string, string>;
   className?: string;
   gridItemType: GridItemType;
 }
@@ -20,11 +21,11 @@ const componentsMap = {
   [GridItemType.FilterGridItem]: FilterGridItem,
 };
 
-function SectionGrid({ size, items, className, gridItemType }: Props) {
+function SectionGrid({ size, items, className, gridItemType, params }: Props) {
   const itemsList = useMemo(() => {
     return items.map((item, index) => {
       const Component = componentsMap[gridItemType];
-      return <Component key={index} item={item} />;
+      return <Component key={index} item={item} params={params} />;
     })
   }, [items])
 

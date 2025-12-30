@@ -13,9 +13,5 @@ export const routing = defineRouting({
       'pl': '/konfiguracja/[slug]',
       'en': '/configuration/[slug]',
     },
-    '/finalization/[slug]': {
-      'pl': '/finalizacja/[slug]',
-      'en': '/finalization/[slug]',
-    },
   }
 });

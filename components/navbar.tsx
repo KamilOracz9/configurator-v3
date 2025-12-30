@@ -35,7 +35,7 @@ interface MenuItem {
   items?: MenuItem[];
 }
 
-interface Navbar1Props {
+interface NavbarProps {
   className?: string;
   logo?: {
     url: string;
@@ -71,7 +71,7 @@ const Navbar = ({
     // },
   ],
   className,
-}: Navbar1Props) => {
+}: NavbarProps) => {
   return (
     <section className={cn("py-4", className)}>
       <div className="container w-full">

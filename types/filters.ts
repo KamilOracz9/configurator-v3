@@ -15,4 +15,5 @@ export type FiltersMappedItemType = {
     withBackground: boolean;
     filterName: string;
     isActive: boolean;
+    query?: Record<string, string>;
 }

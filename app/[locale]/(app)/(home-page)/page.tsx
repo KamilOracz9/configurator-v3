@@ -1,13 +1,13 @@
 import { SectionAccordion, SectionAccordionContent, SectionAccordionItem, SectionAccordionTrigger } from "@/components/ui/custom/section-accordion";
 import SectionGrid, { GridItemType } from "@/components/ui/custom/section-grid";
 import { getFiltersData, mapCategories, mapColors, mapDoorsCount, mapDoorsTypes, mapShapes } from "@/utils/filters";
-import { getProductsData } from "@/utils/products";
+import { getProducts } from "@/utils/products";
 import { getTranslations } from "next-intl/server";
 
 export default async function Home() {
   const t = await getTranslations("HomePage")
   const filters = await getFiltersData();
-  const products = await getProductsData();
+  const products = await getProducts();
 
   const categories = mapCategories(filters.categories);
   const colors = mapColors(filters.product_color);

@@ -28,5 +28,17 @@
             "Button": "Konfiguruj",
             "Price": "Cena od {price} zł netto"
         }
+    },
+    "ConfigurationPage": {
+        "ClearConfiguration": "Wyczyść konfigurację",
+        "Accordions": {
+            "MontageSites": {
+                "Title": "Strona montażu",
+                "Items": {
+                    "141": "Lewa",
+                    "142": "Prawa"
+                }
+            }
+        }
     }
 }

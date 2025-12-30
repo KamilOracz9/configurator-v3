@@ -4,14 +4,15 @@ import { Provider } from 'react-redux'
 import { makeStore, AppStore } from '@/lib/redux/store'
 
 export default function StoreProvider({
-  children
+  children,
+  preloadedState
 }: {
   children: React.ReactNode
+  preloadedState?: any
 }) {
   const storeRef = useRef<AppStore | null>(null)
   if (!storeRef.current) {
-    // Create the store instance the first time this renders
-    storeRef.current = makeStore()
+    storeRef.current = makeStore(preloadedState)
   }
 
   return <Provider store={storeRef.current}>{children}</Provider>

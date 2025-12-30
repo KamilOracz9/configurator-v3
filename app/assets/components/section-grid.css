@@ -23,6 +23,14 @@
         }
     }
 
+    .section-grid-lg {
+        --max-column-width: var(--section-grid-max-column-width-lg);
+
+        p {
+            @apply p-2;
+        }
+    }
+
     .section-grid-auto {
         grid-auto-flow: column;
         grid-auto-columns: max-content;
